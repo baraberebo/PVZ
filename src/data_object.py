@@ -1,0 +1,82 @@
+from cmath import inf
+
+data = {
+    0:{
+        'PATH' : '../picture/other/fb.png',
+        'IMAGE_INDEX_MAX' : 0,
+        'IMAGE_INDEX_CD' :0.0,
+        'POSITION_CD' : 0.008,
+        'SUMMON_CD': -1,
+        'SIZE' : (25,25),
+        'SPEED':(10,0),
+        'CAN_LOOT': False,
+        'VALUE' : 0,
+        'HP':1,
+        'ATT':1,
+    },
+    1:{
+        'PATH' : "../picture/zombie/0",
+        'IMAGE_INDEX_MAX': 15,
+        'IMAGE_INDEX_CD': 0.2,
+        'POSITION_CD': 0.2,
+        'SUMMON_CD': -1,
+        'SIZE' : (100,128),
+        'SPEED':(-2,0),
+        'CAN_LOOT': False,
+        'VALUE': 0,
+        'HP':5,
+        'ATT':1,
+    },
+    2:{
+        'PATH' : "../picture/other/sunlight",
+        'IMAGE_INDEX_MAX': 29,
+        'IMAGE_INDEX_CD': 0.1,
+        'POSITION_CD': 0.1,
+        'SUMMON_CD': -1,
+        'SIZE' : (50,50),
+        'SPEED': (0,1),
+        'CAN_LOOT': True,
+        'VALUE': 25,
+        'HP':1000,
+        'ATT':0
+    },
+    3:{
+        'PATH' : "../picture/plant/sunflower",
+        'IMAGE_INDEX_MAX': 19,
+        'IMAGE_INDEX_CD': 0.1,
+        'POSITION_CD': 0.1,
+        'SUMMON_CD': 8,
+        'SIZE' : (100,100),
+        'SPEED': (0,0),
+        'CAN_LOOT': False,
+        'VALUE': 50,
+        'HP':5,
+        'ATT':0
+    },
+    4:{
+        'PATH': "../picture/plant/peashooter",
+        'IMAGE_INDEX_MAX': 15,
+        'IMAGE_INDEX_CD': 0.1,
+        'POSITION_CD': 0.1,
+        'SUMMON_CD': 30,
+        'SIZE': (100, 100),
+        'SPEED': (0, 0),
+        'CAN_LOOT': False,
+        'VALUE': 100,
+        'HP':5,
+        'ATT':0
+    },
+    5:{
+        'PATH': "../picture/plant/naruto",
+        'IMAGE_INDEX_MAX': 15,
+        'IMAGE_INDEX_CD': 0.1,
+        'POSITION_CD': 0.1,
+        'SUMMON_CD': 30,
+        'SIZE': (100, 100),
+        'SPEED': (0, 0),
+        'CAN_LOOT': False,
+        'VALUE': 100,
+        'HP':5,
+        'ATT':0
+    }
+}
